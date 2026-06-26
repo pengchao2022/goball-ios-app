@@ -205,7 +205,6 @@ class GameViewModel: ObservableObject {
         return allMatched
     }
     
-    // MARK: - 球下落
     func dropBalls() {
         var hasChanged = false
         
